@@ -1,0 +1,14 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "max_chars_per_line": 16,
+  "max_gap_s": 0.35,
+  "keep_gap_s": 0.12,
+  "bgm_volume": 0.18,
+  "duck": true,
+  "min_len_s": 30,
+  "max_len_s": 40,
+  "font": "Malgun Gothic",
+  "font_size": 78,
+  "whisper_model": "small"
+}
